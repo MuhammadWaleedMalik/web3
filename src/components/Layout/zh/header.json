@@ -1,0 +1,18 @@
+{
+  "slogan": "公司：您塑造 Web3 职业未来的机会",
+  "nav": {
+    "web3Jobs": "Web3 职位",
+    "salaries": "薪资",
+    "internships": "实习",
+    "learnWeb3": "学习 Web3",
+    "topWeb3Jobs": "顶级 Web3 职位",
+    "login": "登录",
+    "postJob": "发布职位",
+    "myAccount": "我的账户",
+    "logout": "退出"
+  },
+  "languageSelector": {
+    "heading": "选择语言",
+    "changeLanguageLabel": "更改语言"
+  }
+}

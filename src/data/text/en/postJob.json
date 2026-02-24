@@ -1,0 +1,236 @@
+{
+  "pageTitle": "Post a Job",
+  "pageSubtitle": "Find the perfect candidate for your Web3 role",
+  "steps": {
+    "step1": "Job Details",
+    "step2": "Company Info",
+    "step3": "Requirements",
+    "step4": "Review & Post"
+  },
+  "form": {
+    "jobDetails": {
+      "title": "Job Details",
+      "jobTitle": {
+        "label": "Job Title",
+        "placeholder": "e.g., Senior Blockchain Developer",
+        "help": "Be specific and include the seniority level"
+      },
+      "jobCategory": {
+        "label": "Job Category",
+        "placeholder": "Select category",
+        "options": {
+          "development": "Development",
+          "design": "Design",
+          "marketing": "Marketing",
+          "community": "Community",
+          "business": "Business Development",
+          "operations": "Operations",
+          "legal": "Legal & Compliance",
+          "finance": "Finance",
+          "product": "Product Management",
+          "other": "Other"
+        }
+      },
+      "jobType": {
+        "label": "Employment Type",
+        "options": {
+          "fullTime": "Full-time",
+          "partTime": "Part-time",
+          "contract": "Contract",
+          "freelance": "Freelance",
+          "internship": "Internship"
+        }
+      },
+      "workLocation": {
+        "label": "Work Location",
+        "options": {
+          "remote": "Remote",
+          "hybrid": "Hybrid",
+          "onsite": "On-site"
+        }
+      },
+      "location": {
+        "label": "Location",
+        "placeholder": "e.g., San Francisco, CA or Worldwide",
+        "help": "For remote roles, you can specify timezone preferences"
+      },
+      "salary": {
+        "label": "Salary Range",
+        "minPlaceholder": "Minimum",
+        "maxPlaceholder": "Maximum",
+        "currency": "Currency",
+        "period": {
+          "label": "Period",
+          "hourly": "per hour",
+          "monthly": "per month",
+          "yearly": "per year"
+        },
+        "help": "Optional - leave blank if not specified"
+      },
+      "experienceLevel": {
+        "label": "Experience Level",
+        "options": {
+          "entry": "Entry Level",
+          "junior": "Junior",
+          "mid": "Mid-Level",
+          "senior": "Senior",
+          "lead": "Lead",
+          "executive": "Executive"
+        }
+      },
+      "description": {
+        "label": "Job Description",
+        "placeholder": "Describe the role, responsibilities, and what makes this opportunity unique...",
+        "help": "Include details about the role, team, and project"
+      },
+      "tags": {
+        "label": "Required Skills / Tags",
+        "placeholder": "Type a skill and press Enter",
+        "help": "Add relevant skills (e.g., Solidity, React, Community Management)"
+      }
+    },
+    "companyInfo": {
+      "title": "Company Information",
+      "companyName": {
+        "label": "Company Name",
+        "placeholder": "e.g., Web3 Innovations Inc."
+      },
+      "companyLogo": {
+        "label": "Company Logo",
+        "uploadText": "Upload Logo",
+        "dragDrop": "or drag and drop",
+        "fileTypes": "PNG, JPG, SVG up to 2MB",
+        "help": "Recommended size: 200x200px"
+      },
+      "companyWebsite": {
+        "label": "Company Website",
+        "placeholder": "https://your-company.com"
+      },
+      "companySize": {
+        "label": "Company Size",
+        "options": {
+          "1-10": "1-10 employees",
+          "11-50": "11-50 employees",
+          "51-200": "51-200 employees",
+          "201-500": "201-500 employees",
+          "501+": "501+ employees"
+        }
+      },
+      "foundedYear": {
+        "label": "Founded Year",
+        "placeholder": "e.g., 2021"
+      },
+      "industry": {
+        "label": "Industry",
+        "options": {
+          "defi": "DeFi",
+          "nft": "NFT / Gaming",
+          "layer1": "Layer 1 / Infrastructure",
+          "layer2": "Layer 2 / Scaling",
+          "dao": "DAO / Governance",
+          "cefi": "CeFi / Exchange",
+          "wallet": "Wallet / Interface",
+          "tooling": "Developer Tooling",
+          "security": "Security / Auditing",
+          "media": "Media / Education",
+          "other": "Other"
+        }
+      },
+      "companyDescription": {
+        "label": "Company Description",
+        "placeholder": "Tell candidates about your company, mission, and culture...",
+        "help": "Highlight what makes your company unique in Web3"
+      },
+      "benefits": {
+        "label": "Benefits & Perks",
+        "placeholder": "Type a benefit and press Enter",
+        "help": "e.g., Remote work, Token allocation, Health insurance"
+      }
+    },
+    "requirements": {
+      "title": "Requirements & Application",
+      "requiredSkills": {
+        "label": "Required Skills",
+        "placeholder": "Must-have skills (type and press Enter)",
+        "help": "Essential skills candidates must have"
+      },
+      "niceToHave": {
+        "label": "Nice-to-Have Skills",
+        "placeholder": "Preferred skills (type and press Enter)",
+        "help": "Additional skills that would be beneficial"
+      },
+      "responsibilities": {
+        "label": "Key Responsibilities",
+        "placeholder": "List the main responsibilities of this role...",
+        "help": "Break down the day-to-day responsibilities"
+      },
+      "qualifications": {
+        "label": "Qualifications",
+        "placeholder": "List required qualifications and experience...",
+        "help": "Education, years of experience, certifications"
+      },
+      "languages": {
+        "label": "Languages Required",
+        "placeholder": "e.g., English (Fluent), Spanish (Basic)"
+      },
+      "applicationMethod": {
+        "label": "Application Method",
+        "options": {
+          "email": "Email applications",
+          "external": "External link",
+          "internal": "Apply on platform"
+        }
+      },
+      "applicationEmail": {
+        "label": "Application Email",
+        "placeholder": "hr@company.com"
+      },
+      "applicationUrl": {
+        "label": "Application URL",
+        "placeholder": "https://company.com/careers/apply"
+      },
+      "applicationDeadline": {
+        "label": "Application Deadline",
+        "placeholder": "Select date"
+      }
+    },
+    "review": {
+      "title": "Review & Post",
+      "preview": "Job Post Preview",
+      "edit": "Edit",
+      "confirmDetails": "Please review all details before posting",
+      "payment": {
+        "title": "Payment Details",
+        "free": "Free Post",
+        "price": "Post Price",
+        "total": "Total"
+      },
+      "terms": {
+        "agree": "I agree to the",
+        "termsLink": "Terms of Service",
+        "and": "and",
+        "privacyLink": "Privacy Policy"
+      }
+    },
+    "buttons": {
+      "back": "Back",
+      "next": "Next",
+      "review": "Review",
+      "post": "Post Job",
+      "posting": "Posting...",
+      "saveDraft": "Save Draft",
+      "preview": "Preview"
+    },
+    "messages": {
+      "success": "Job posted successfully!",
+      "error": "Error posting job. Please try again.",
+      "required": "This field is required",
+      "invalidEmail": "Invalid email address",
+      "invalidUrl": "Invalid URL",
+      "minSalary": "Minimum salary must be less than maximum",
+      "maxSalary": "Maximum salary must be greater than minimum",
+      "fileTooLarge": "File size must be less than 2MB",
+      "invalidFileType": "Invalid file type. Please upload PNG, JPG, or SVG"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pageTitle": "Cookie Policy",
+  "lastUpdated": "Last Updated: September 1, 2025",
+  "introduction": "This Cookie Policy explains how STIB-MIVB uses cookies and similar technologies to recognize you when you visit our website. It explains what these technologies are and why we use them, as well as your rights to control our use of them.",
+  "sections": [
+    {
+      "title": "What Are Cookies?",
+      "content": "Cookies are small data files that are placed on your computer or mobile device when you visit a website. Cookies are widely used by website owners in order to make their websites work, or to work more efficiently, as well as to provide reporting information.\n\nCookies set by the website owner (in this case, STIB-MIVB) are called 'first-party cookies'. Cookies set by parties other than the website owner are called 'third-party cookies'. Third-party cookies enable third-party features or functionality to be provided on or through the website (e.g., advertising, interactive content, and analytics). The parties that set these third-party cookies can recognize your computer both when it visits the website in question and also when it visits certain other websites."
+    },
+    {
+      "title": "Why Do We Use Cookies?",
+      "content": "We use first-party and third-party cookies for several reasons. Some cookies are required for technical reasons in order for our website to operate, and we refer to these as 'essential' or 'strictly necessary' cookies. Other cookies also enable us to track and target the interests of our users to enhance the experience on our website. Third parties serve cookies through our website for advertising, analytics, and other purposes."
+    },
+    {
+      "title": "Types of Cookies We Use",
+      "content": "The specific types of first and third-party cookies served through our website and the purposes they perform are described below:",
+      "subsections": [
+        {
+          "title": "Essential Cookies",
+          "content": "These cookies are strictly necessary to provide you with services available through our website and to use some of its features, such as access to secure areas.",
+          "examples": [
+            "Authentication cookies",
+            "Security cookies",
+            "Session cookies"
+          ]
+        },
+        {
+          "title": "Performance and Analytics Cookies",
+          "content": "These cookies are used to enhance the performance and functionality of our website but are non-essential to their use. However, without these cookies, certain functionality may become unavailable.",
+          "examples": [
+            "Google Analytics",
+            "Visitor behavior tracking",
+            "Page load optimization"
+          ]
+        },
+        {
+          "title": "Functional Cookies",
+          "content": "These cookies enable the website to provide enhanced functionality and personalization. They may be set by us or by third-party providers whose services we have added to our pages.",
+          "examples": [
+            "Language preferences",
+            "Region selection",
+            "Saved settings"
+          ]
+        },
+        {
+          "title": "Targeting and Advertising Cookies",
+          "content": "These cookies are used to make advertising messages more relevant to you. They perform functions like preventing the same ad from continuously reappearing, ensuring that ads are properly displayed, and in some cases selecting advertisements that are based on your interests.",
+          "examples": [
+            "Retargeting pixels",
+            "Ad serving cookies",
+            "Social media pixels"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Can You Control Cookies?",
+      "content": "You have the right to decide whether to accept or reject cookies. You can exercise your cookie preferences by clicking on the appropriate opt-out links provided in the cookie banner or by setting your browser preferences.\n\nBrowser Controls: Most browsers allow you to control cookies through their settings preferences. However, if you limit the ability of websites to set cookies, you may worsen your overall user experience, as it will no longer be personalized to you. It may also stop you from saving customized settings like login information.\n\nPlease note that disabling cookies may affect the functionality of this and many other websites that you visit. Disabling cookies will usually result in also disabling certain functionality and features of this site."
+    },
+    {
+      "title": "How Often Will We Update This Cookie Policy?",
+      "content": "We may update this Cookie Policy from time to time in order to reflect, for example, changes to the cookies we use or for other operational, legal, or regulatory reasons. Please therefore revisit this Cookie Policy regularly to stay informed about our use of cookies and related technologies."
+    },
+    {
+      "title": "Cookie Duration",
+      "content": "Cookies can remain on your computer or mobile device for different periods of time. Some cookies are 'session cookies' which exist only while your browser is open and are deleted automatically once you close your browser. Other cookies are 'persistent cookies' which remain on your device after you close your browser and can be used to recognize your device when you open your browser and browse the internet again."
+    },
+    {
+      "title": "Third-Party Cookies",
+      "content": "In addition to our own cookies, we may also use various third-party cookies to report usage statistics of the website, deliver advertisements on and through the website, and so on. These cookies are set by domains that are not owned or operated by STIB-MIVB."
+    }
+  ],
+  "footer": {
+    "question": "If you have any questions about our use of cookies, please contact us at",
+    "email": "privacy@stib-mivb.brussels"
+  },
+  "buttons": {
+    "acceptAll": "Accept All Cookies",
+    "rejectAll": "Reject All",
+    "customize": "Customize Settings",
+    "save": "Save Preferences",
+    "backToHome": "Back to Home"
+  }
+}

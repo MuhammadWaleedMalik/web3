@@ -1,0 +1,18 @@
+{
+  "slogan": "Empresas: Tu oportunidad de dar forma al futuro de las carreras Web3",
+  "nav": {
+    "web3Jobs": "Empleos Web3",
+    "salaries": "Salarios",
+    "internships": "Prácticas",
+    "learnWeb3": "Aprende Web3",
+    "topWeb3Jobs": "Top Empleos Web3",
+    "login": "Iniciar sesión",
+    "postJob": "Publicar empleo",
+    "myAccount": "Mi cuenta",
+    "logout": "Cerrar sesión"
+  },
+  "languageSelector": {
+    "heading": "Seleccionar idioma",
+    "changeLanguageLabel": "Cambiar idioma"
+  }
+}

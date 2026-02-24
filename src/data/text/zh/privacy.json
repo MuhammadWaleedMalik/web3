@@ -1,0 +1,38 @@
+{
+  "pageTitle": "Política de Privacidad",
+  "lastUpdated": "Última actualización: 1 de septiembre de 2025",
+  "sections": [
+    {
+      "title": "Responsabilidad del Tratamiento de Datos",
+      "content": "STIB-MIVB es calificada como responsable del tratamiento de datos personales únicamente para el tratamiento de datos recogidos por la propia STIB-MIVB."
+    },
+    {
+      "title": "Fines del Tratamiento de Datos",
+      "content": "Los datos personales recogidos se utilizan para los siguientes fines:\n- Creación de perfiles de usuario;\n- Proporcionar una plataforma que permita a los usuarios acceder, compartir e intercambiar datos y conjuntos de datos;\n- Proporcionar API para el acceso a conjuntos de datos;\n- Supervisar la aplicación de las presentes Condiciones de Uso y de cualquier uso legítimo y/o ilegítimo de la información, lo que también incluye todas las medidas para evitar el fraude;\n- Elaborar estadísticas sobre visitas/descargas."
+    },
+    {
+      "title": "Datos Recogidos",
+      "content": "Este tratamiento de datos afecta a los siguientes datos relativos a los usuarios de servicios relacionados con datos abiertos:\n- Nombre\n- Apellidos\n- Dirección de correo electrónico\n- Contraseña cifrada\n- Dirección IP\n- Otros datos profesionales\n- Empresa que le emplea\n- País\n- Tipo de acceso concedido"
+    },
+    {
+      "title": "Justificaciones del Tratamiento de Datos",
+      "content": "El tratamiento de estos datos se basa en la ejecución del contrato de licencia de uso de la plataforma de Datos Abiertos celebrado entre usted y STIB-MIVB, así como en el interés legítimo de STIB-MIVB de supervisar la aplicación de las condiciones de reutilización de la licencia para prevenir fraudes y elaborar estadísticas."
+    },
+    {
+      "title": "Origen de los Datos",
+      "content": "Usted proporciona estos datos cuando se registra en la plataforma de Datos Abiertos."
+    },
+    {
+      "title": "Compartición de Datos con Terceros",
+      "content": "Nuestra plataforma de Datos Abiertos está alojada por un proveedor de servicios que, en esta calidad, gestiona los datos que usted nos proporciona."
+    },
+    {
+      "title": "Período de Conservación de Datos",
+      "content": "Los datos se conservan durante un período máximo de 1 año."
+    }
+  ],
+  "footer": {
+    "question": "Si tiene alguna pregunta sobre estos términos, póngase en contacto con nosotros en",
+    "email": "privacy@stib-mivb.brussels"
+  }
+}

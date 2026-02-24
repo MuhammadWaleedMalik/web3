@@ -1,0 +1,84 @@
+{
+  "pageTitle": "Política de Cookies",
+  "lastUpdated": "Última actualización: 1 de septiembre de 2025",
+  "introduction": "Esta Política de Cookies explica cómo STIB-MIVB utiliza cookies y tecnologías similares para reconocerle cuando visita nuestro sitio web. Explica qué son estas tecnologías y por qué las utilizamos, así como sus derechos para controlar nuestro uso de ellas.",
+  "sections": [
+    {
+      "title": "¿Qué son las Cookies?",
+      "content": "Las cookies son pequeños archivos de datos que se colocan en su ordenador o dispositivo móvil cuando visita un sitio web. Las cookies son ampliamente utilizadas por los propietarios de sitios web para que sus sitios web funcionen, o para que funcionen de manera más eficiente, así como para proporcionar información de informes.\n\nLas cookies establecidas por el propietario del sitio web (en este caso, STIB-MIVB) se denominan 'cookies de origen' o 'first-party cookies'. Las cookies establecidas por partes distintas al propietario del sitio web se denominan 'cookies de terceros'. Las cookies de terceros permiten que se proporcionen funciones o características de terceros en o a través del sitio web (por ejemplo, publicidad, contenido interactivo y análisis). Las partes que establecen estas cookies de terceros pueden reconocer su ordenador tanto cuando visita el sitio web en cuestión como cuando visita ciertos otros sitios web."
+    },
+    {
+      "title": "¿Por qué utilizamos Cookies?",
+      "content": "Utilizamos cookies de origen y de terceros por varias razones. Algunas cookies son necesarias por razones técnicas para que nuestro sitio web funcione, y nos referimos a ellas como cookies 'esenciales' o 'estrictamente necesarias'. Otras cookies también nos permiten rastrear y orientar los intereses de nuestros usuarios para mejorar la experiencia en nuestro sitio web. Terceros sirven cookies a través de nuestro sitio web para publicidad, análisis y otros fines."
+    },
+    {
+      "title": "Tipos de Cookies que Utilizamos",
+      "content": "Los tipos específicos de cookies de origen y de terceros servidas a través de nuestro sitio web y los propósitos que realizan se describen a continuación:",
+      "subsections": [
+        {
+          "title": "Cookies Esenciales",
+          "content": "Estas cookies son estrictamente necesarias para proporcionarle los servicios disponibles a través de nuestro sitio web y para utilizar algunas de sus funciones, como el acceso a áreas seguras.",
+          "examples": [
+            "Cookies de autenticación",
+            "Cookies de seguridad",
+            "Cookies de sesión"
+          ]
+        },
+        {
+          "title": "Cookies de Rendimiento y Análisis",
+          "content": "Estas cookies se utilizan para mejorar el rendimiento y la funcionalidad de nuestro sitio web, pero no son esenciales para su uso. Sin embargo, sin estas cookies, cierta funcionalidad puede no estar disponible.",
+          "examples": [
+            "Google Analytics",
+            "Seguimiento de comportamiento del visitante",
+            "Optimización de carga de página"
+          ]
+        },
+        {
+          "title": "Cookies Funcionales",
+          "content": "Estas cookies permiten que el sitio web proporcione funcionalidad y personalización mejoradas. Pueden ser establecidas por nosotros o por proveedores de terceros cuyos servicios hemos agregado a nuestras páginas.",
+          "examples": [
+            "Preferencias de idioma",
+            "Selección de región",
+            "Configuraciones guardadas"
+          ]
+        },
+        {
+          "title": "Cookies de Publicidad y Segmentación",
+          "content": "Estas cookies se utilizan para hacer que los mensajes publicitarios sean más relevantes para usted. Realizan funciones como evitar que el mismo anuncio aparezca continuamente, garantizar que los anuncios se muestren correctamente y, en algunos casos, seleccionar anuncios basados en sus intereses.",
+          "examples": [
+            "Píxeles de retargeting",
+            "Cookies de entrega de anuncios",
+            "Píxeles de redes sociales"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Cómo Puede Controlar las Cookies?",
+      "content": "Usted tiene derecho a decidir si acepta o rechaza las cookies. Puede ejercer sus preferencias de cookies haciendo clic en los enlaces de exclusión apropiados proporcionados en el banner de cookies o configurando las preferencias de su navegador.\n\nControles del navegador: La mayoría de los navegadores le permiten controlar las cookies a través de sus preferencias de configuración. Sin embargo, si limita la capacidad de los sitios web para establecer cookies, puede empeorar su experiencia general de usuario, ya que dejará de estar personalizada para usted. También puede impedirle guardar configuraciones personalizadas como la información de inicio de sesión.\n\nTenga en cuenta que deshabilitar las cookies puede afectar la funcionalidad de este y de muchos otros sitios web que visite. Deshabilitar las cookies generalmente resultará también en deshabilitar cierta funcionalidad y características de este sitio."
+    },
+    {
+      "title": "¿Con Qué Frecuencia Actualizaremos Esta Política de Cookies?",
+      "content": "Podemos actualizar esta Política de Cookies de vez en cuando para reflejar, por ejemplo, cambios en las cookies que utilizamos o por otras razones operativas, legales o regulatorias. Por lo tanto, visite regularmente esta Política de Cookies para mantenerse informado sobre nuestro uso de cookies y tecnologías relacionadas."
+    },
+    {
+      "title": "Duración de las Cookies",
+      "content": "Las cookies pueden permanecer en su ordenador o dispositivo móvil durante diferentes períodos de tiempo. Algunas cookies son 'cookies de sesión' que existen solo mientras su navegador está abierto y se eliminan automáticamente una vez que cierra su navegador. Otras cookies son 'cookies persistentes' que permanecen en su dispositivo después de cerrar su navegador y pueden usarse para reconocer su dispositivo cuando abre su navegador y navega por internet nuevamente."
+    },
+    {
+      "title": "Cookies de Terceros",
+      "content": "Además de nuestras propias cookies, también podemos utilizar varias cookies de terceros para informar estadísticas de uso del sitio web, entregar anuncios en y a través del sitio web, etc. Estas cookies son establecidas por dominios que no son propiedad ni están operados por STIB-MIVB."
+    }
+  ],
+  "footer": {
+    "question": "Si tiene alguna pregunta sobre nuestro uso de cookies, póngase en contacto con nosotros en",
+    "email": "privacy@stib-mivb.brussels"
+  },
+  "buttons": {
+    "acceptAll": "Aceptar Todas las Cookies",
+    "rejectAll": "Rechazar Todas",
+    "customize": "Personalizar Configuración",
+    "save": "Guardar Preferencias",
+    "backToHome": "Volver al Inicio"
+  }
+}

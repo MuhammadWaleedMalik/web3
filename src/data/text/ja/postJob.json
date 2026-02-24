@@ -1,0 +1,236 @@
+{
+  "pageTitle": "求人投稿",
+  "pageSubtitle": "Web3のポジションに最適な候補者を見つけましょう",
+  "steps": {
+    "step1": "求人詳細",
+    "step2": "企業情報",
+    "step3": "要件",
+    "step4": "確認 & 投稿"
+  },
+  "form": {
+    "jobDetails": {
+      "title": "求人詳細",
+      "jobTitle": {
+        "label": "求人タイトル",
+        "placeholder": "例: Senior Blockchain Developer",
+        "help": "具体的に記載し、シニアリティレベルを含めてください"
+      },
+      "jobCategory": {
+        "label": "求人カテゴリ",
+        "placeholder": "カテゴリを選択",
+        "options": {
+          "development": "開発",
+          "design": "デザイン",
+          "marketing": "マーケティング",
+          "community": "コミュニティ",
+          "business": "ビジネス開発",
+          "operations": "オペレーション",
+          "legal": "法務・コンプライアンス",
+          "finance": "ファイナンス",
+          "product": "プロダクトマネジメント",
+          "other": "その他"
+        }
+      },
+      "jobType": {
+        "label": "雇用形態",
+        "options": {
+          "fullTime": "フルタイム",
+          "partTime": "パートタイム",
+          "contract": "契約",
+          "freelance": "フリーランス",
+          "internship": "インターンシップ"
+        }
+      },
+      "workLocation": {
+        "label": "勤務地",
+        "options": {
+          "remote": "リモート",
+          "hybrid": "ハイブリッド",
+          "onsite": "出社"
+        }
+      },
+      "location": {
+        "label": "勤務地詳細",
+        "placeholder": "例: San Francisco, CA または Worldwide",
+        "help": "リモートの場合、タイムゾーンの希望を記載できます"
+      },
+      "salary": {
+        "label": "給与範囲",
+        "minPlaceholder": "最低",
+        "maxPlaceholder": "最高",
+        "currency": "通貨",
+        "period": {
+          "label": "期間",
+          "hourly": "時給",
+          "monthly": "月給",
+          "yearly": "年収"
+        },
+        "help": "任意 - 未記載の場合は空欄でOK"
+      },
+      "experienceLevel": {
+        "label": "経験レベル",
+        "options": {
+          "entry": "エントリーレベル",
+          "junior": "ジュニア",
+          "mid": "ミドルレベル",
+          "senior": "シニア",
+          "lead": "リード",
+          "executive": "エグゼクティブ"
+        }
+      },
+      "description": {
+        "label": "求人内容",
+        "placeholder": "役割、責任、この機会の魅力などを記述してください...",
+        "help": "役割、チーム、プロジェクトの詳細を含めてください"
+      },
+      "tags": {
+        "label": "必須スキル / タグ",
+        "placeholder": "スキルを入力してEnterを押してください",
+        "help": "関連スキル（例: Solidity, React, Community Management）を追加"
+      }
+    },
+    "companyInfo": {
+      "title": "企業情報",
+      "companyName": {
+        "label": "企業名",
+        "placeholder": "例: Web3 Innovations Inc."
+      },
+      "companyLogo": {
+        "label": "企業ロゴ",
+        "uploadText": "ロゴをアップロード",
+        "dragDrop": "またはドラッグ＆ドロップ",
+        "fileTypes": "PNG, JPG, SVG（最大2MB）",
+        "help": "推奨サイズ: 200x200px"
+      },
+      "companyWebsite": {
+        "label": "企業ウェブサイト",
+        "placeholder": "https://your-company.com"
+      },
+      "companySize": {
+        "label": "企業規模",
+        "options": {
+          "1-10": "1-10名",
+          "11-50": "11-50名",
+          "51-200": "51-200名",
+          "201-500": "201-500名",
+          "501+": "501名以上"
+        }
+      },
+      "foundedYear": {
+        "label": "設立年",
+        "placeholder": "例: 2021"
+      },
+      "industry": {
+        "label": "業界",
+        "options": {
+          "defi": "DeFi",
+          "nft": "NFT / ゲーム",
+          "layer1": "Layer 1 / インフラ",
+          "layer2": "Layer 2 / スケーリング",
+          "dao": "DAO / ガバナンス",
+          "cefi": "CeFi / 取引所",
+          "wallet": "ウォレット / インターフェース",
+          "tooling": "開発ツール",
+          "security": "セキュリティ / 監査",
+          "media": "メディア / 教育",
+          "other": "その他"
+        }
+      },
+      "companyDescription": {
+        "label": "企業紹介",
+        "placeholder": "企業、ミッション、文化について候補者に伝えましょう...",
+        "help": "Web3における貴社の独自性を強調してください"
+      },
+      "benefits": {
+        "label": "福利厚生・特典",
+        "placeholder": "福利厚生を入力してEnterを押してください",
+        "help": "例: リモートワーク、トークン配布、健康保険"
+      }
+    },
+    "requirements": {
+      "title": "要件と応募方法",
+      "requiredSkills": {
+        "label": "必須スキル",
+        "placeholder": "必須スキル（入力してEnter）",
+        "help": "候補者が必ず持っているべきスキル"
+      },
+      "niceToHave": {
+        "label": "歓迎スキル",
+        "placeholder": "歓迎スキル（入力してEnter）",
+        "help": "あれば有利になる追加スキル"
+      },
+      "responsibilities": {
+        "label": "主な業務内容",
+        "placeholder": "この役割の主な責任を記載してください...",
+        "help": "日常業務を具体的に分解して記載"
+      },
+      "qualifications": {
+        "label": "応募資格",
+        "placeholder": "必要な資格・経験を記載してください...",
+        "help": "学歴、経験年数、資格など"
+      },
+      "languages": {
+        "label": "必要言語",
+        "placeholder": "例: English (Fluent), Japanese (Business)"
+      },
+      "applicationMethod": {
+        "label": "応募方法",
+        "options": {
+          "email": "メールでの応募",
+          "external": "外部リンク",
+          "internal": "プラットフォーム上で応募"
+        }
+      },
+      "applicationEmail": {
+        "label": "応募先メールアドレス",
+        "placeholder": "hr@company.com"
+      },
+      "applicationUrl": {
+        "label": "応募URL",
+        "placeholder": "https://company.com/careers/apply"
+      },
+      "applicationDeadline": {
+        "label": "応募締切日",
+        "placeholder": "日付を選択"
+      }
+    },
+    "review": {
+      "title": "確認 & 投稿",
+      "preview": "求人プレビュー",
+      "edit": "編集",
+      "confirmDetails": "投稿前にすべての内容を確認してください",
+      "payment": {
+        "title": "支払い情報",
+        "free": "無料投稿",
+        "price": "投稿料金",
+        "total": "合計"
+      },
+      "terms": {
+        "agree": "私は",
+        "termsLink": "利用規約",
+        "and": "および",
+        "privacyLink": "プライバシーポリシー"
+      }
+    },
+    "buttons": {
+      "back": "戻る",
+      "next": "次へ",
+      "review": "確認",
+      "post": "求人を投稿",
+      "posting": "投稿中...",
+      "saveDraft": "下書き保存",
+      "preview": "プレビュー"
+    },
+    "messages": {
+      "success": "求人が正常に投稿されました！",
+      "error": "求人の投稿に失敗しました。もう一度お試しください。",
+      "required": "この項目は必須です",
+      "invalidEmail": "無効なメールアドレスです",
+      "invalidUrl": "無効なURLです",
+      "minSalary": "最低給与は最高給与より低く設定してください",
+      "maxSalary": "最高給与は最低給与より高く設定してください",
+      "fileTooLarge": "ファイルサイズは2MB未満にしてください",
+      "invalidFileType": "無効なファイル形式です。PNG、JPG、SVGをアップロードしてください"
+    }
+  }
+}

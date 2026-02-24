@@ -1,0 +1,18 @@
+{
+  "slogan": "企業：Web3 キャリアの未来を形作る機会",
+  "nav": {
+    "web3Jobs": "Web3 求人",
+    "salaries": "給与",
+    "internships": "インターンシップ",
+    "learnWeb3": "Web3 を学ぶ",
+    "topWeb3Jobs": "トップ Web3 求人",
+    "login": "ログイン",
+    "postJob": "求人投稿",
+    "myAccount": "マイアカウント",
+    "logout": "ログアウト"
+  },
+  "languageSelector": {
+    "heading": "言語を選択",
+    "changeLanguageLabel": "言語を変更"
+  }
+}

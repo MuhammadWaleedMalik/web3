@@ -1,0 +1,236 @@
+{
+  "pageTitle": "Publicar una Oferta de Empleo",
+  "pageSubtitle": "Encuentra al candidato perfecto para tu rol en Web3",
+  "steps": {
+    "step1": "Detalles del Puesto",
+    "step2": "Información de la Empresa",
+    "step3": "Requisitos",
+    "step4": "Revisar y Publicar"
+  },
+  "form": {
+    "jobDetails": {
+      "title": "Detalles del Puesto",
+      "jobTitle": {
+        "label": "Título del Puesto",
+        "placeholder": "ej., Senior Blockchain Developer",
+        "help": "Sé específico e incluye el nivel de seniority"
+      },
+      "jobCategory": {
+        "label": "Categoría del Puesto",
+        "placeholder": "Selecciona categoría",
+        "options": {
+          "development": "Desarrollo",
+          "design": "Diseño",
+          "marketing": "Marketing",
+          "community": "Comunidad",
+          "business": "Desarrollo de Negocios",
+          "operations": "Operaciones",
+          "legal": "Legal y Cumplimiento",
+          "finance": "Finanzas",
+          "product": "Gestión de Producto",
+          "other": "Otro"
+        }
+      },
+      "jobType": {
+        "label": "Tipo de Empleo",
+        "options": {
+          "fullTime": "Tiempo completo",
+          "partTime": "Tiempo parcial",
+          "contract": "Contrato",
+          "freelance": "Freelance",
+          "internship": "Prácticas / Pasantías"
+        }
+      },
+      "workLocation": {
+        "label": "Ubicación de Trabajo",
+        "options": {
+          "remote": "Remoto",
+          "hybrid": "Híbrido",
+          "onsite": "Presencial"
+        }
+      },
+      "location": {
+        "label": "Ubicación",
+        "placeholder": "ej., San Francisco, CA o Mundial",
+        "help": "Para roles remotos, puedes especificar preferencias de zona horaria"
+      },
+      "salary": {
+        "label": "Rango Salarial",
+        "minPlaceholder": "Mínimo",
+        "maxPlaceholder": "Máximo",
+        "currency": "Moneda",
+        "period": {
+          "label": "Período",
+          "hourly": "por hora",
+          "monthly": "por mes",
+          "yearly": "por año"
+        },
+        "help": "Opcional - dejar en blanco si no se especifica"
+      },
+      "experienceLevel": {
+        "label": "Nivel de Experiencia",
+        "options": {
+          "entry": "Nivel de Entrada",
+          "junior": "Junior",
+          "mid": "Nivel Medio",
+          "senior": "Senior",
+          "lead": "Líder",
+          "executive": "Ejecutivo"
+        }
+      },
+      "description": {
+        "label": "Descripción del Puesto",
+        "placeholder": "Describe el rol, responsabilidades y qué hace única esta oportunidad...",
+        "help": "Incluye detalles sobre el rol, equipo y proyecto"
+      },
+      "tags": {
+        "label": "Habilidades Requeridas / Etiquetas",
+        "placeholder": "Escribe una habilidad y presiona Enter",
+        "help": "Agrega habilidades relevantes (ej., Solidity, React, Community Management)"
+      }
+    },
+    "companyInfo": {
+      "title": "Información de la Empresa",
+      "companyName": {
+        "label": "Nombre de la Empresa",
+        "placeholder": "ej., Web3 Innovations Inc."
+      },
+      "companyLogo": {
+        "label": "Logo de la Empresa",
+        "uploadText": "Subir Logo",
+        "dragDrop": "o arrastra y suelta",
+        "fileTypes": "PNG, JPG, SVG hasta 2MB",
+        "help": "Tamaño recomendado: 200x200px"
+      },
+      "companyWebsite": {
+        "label": "Sitio Web de la Empresa",
+        "placeholder": "https://tu-empresa.com"
+      },
+      "companySize": {
+        "label": "Tamaño de la Empresa",
+        "options": {
+          "1-10": "1-10 empleados",
+          "11-50": "11-50 empleados",
+          "51-200": "51-200 empleados",
+          "201-500": "201-500 empleados",
+          "501+": "501+ empleados"
+        }
+      },
+      "foundedYear": {
+        "label": "Año de Fundación",
+        "placeholder": "ej., 2021"
+      },
+      "industry": {
+        "label": "Industria",
+        "options": {
+          "defi": "DeFi",
+          "nft": "NFT / Gaming",
+          "layer1": "Layer 1 / Infraestructura",
+          "layer2": "Layer 2 / Escalabilidad",
+          "dao": "DAO / Gobernanza",
+          "cefi": "CeFi / Exchange",
+          "wallet": "Wallet / Interfaz",
+          "tooling": "Herramientas para Desarrolladores",
+          "security": "Seguridad / Auditoría",
+          "media": "Medios / Educación",
+          "other": "Otro"
+        }
+      },
+      "companyDescription": {
+        "label": "Descripción de la Empresa",
+        "placeholder": "Cuéntale a los candidatos sobre tu empresa, misión y cultura...",
+        "help": "Destaca qué hace única a tu empresa en Web3"
+      },
+      "benefits": {
+        "label": "Beneficios y Ventajas",
+        "placeholder": "Escribe un beneficio y presiona Enter",
+        "help": "ej., Trabajo remoto, Asignación de tokens, Seguro médico"
+      }
+    },
+    "requirements": {
+      "title": "Requisitos y Método de Aplicación",
+      "requiredSkills": {
+        "label": "Habilidades Requeridas",
+        "placeholder": "Habilidades imprescindibles (escribe y presiona Enter)",
+        "help": "Habilidades esenciales que los candidatos deben tener"
+      },
+      "niceToHave": {
+        "label": "Habilidades Deseables",
+        "placeholder": "Habilidades preferidas (escribe y presiona Enter)",
+        "help": "Habilidades adicionales que serían ventajosas"
+      },
+      "responsibilities": {
+        "label": "Responsabilidades Principales",
+        "placeholder": "Lista las principales responsabilidades de este rol...",
+        "help": "Desglosa las tareas diarias"
+      },
+      "qualifications": {
+        "label": "Requisitos y Calificaciones",
+        "placeholder": "Lista los requisitos de calificación y experiencia...",
+        "help": "Educación, años de experiencia, certificaciones"
+      },
+      "languages": {
+        "label": "Idiomas Requeridos",
+        "placeholder": "ej., Español (Nativo), Inglés (Avanzado)"
+      },
+      "applicationMethod": {
+        "label": "Método de Aplicación",
+        "options": {
+          "email": "Aplicaciones por correo electrónico",
+          "external": "Enlace externo",
+          "internal": "Aplicar en la plataforma"
+        }
+      },
+      "applicationEmail": {
+        "label": "Correo Electrónico de Aplicación",
+        "placeholder": "rrhh@empresa.com"
+      },
+      "applicationUrl": {
+        "label": "URL de Aplicación",
+        "placeholder": "https://empresa.com/carreras/aplicar"
+      },
+      "applicationDeadline": {
+        "label": "Fecha Límite de Aplicación",
+        "placeholder": "Selecciona fecha"
+      }
+    },
+    "review": {
+      "title": "Revisar y Publicar",
+      "preview": "Vista Previa de la Oferta",
+      "edit": "Editar",
+      "confirmDetails": "Por favor revisa todos los detalles antes de publicar",
+      "payment": {
+        "title": "Detalles de Pago",
+        "free": "Publicación Gratuita",
+        "price": "Precio de Publicación",
+        "total": "Total"
+      },
+      "terms": {
+        "agree": "Acepto los",
+        "termsLink": "Términos de Servicio",
+        "and": "y la",
+        "privacyLink": "Política de Privacidad"
+      }
+    },
+    "buttons": {
+      "back": "Atrás",
+      "next": "Siguiente",
+      "review": "Revisar",
+      "post": "Publicar Oferta",
+      "posting": "Publicando...",
+      "saveDraft": "Guardar Borrador",
+      "preview": "Vista Previa"
+    },
+    "messages": {
+      "success": "¡Oferta publicada con éxito!",
+      "error": "Error al publicar la oferta. Por favor intenta de nuevo.",
+      "required": "Este campo es obligatorio",
+      "invalidEmail": "Dirección de correo inválida",
+      "invalidUrl": "URL inválida",
+      "minSalary": "El salario mínimo debe ser menor que el máximo",
+      "maxSalary": "El salario máximo debe ser mayor que el mínimo",
+      "fileTooLarge": "El tamaño del archivo debe ser menor a 2MB",
+      "invalidFileType": "Tipo de archivo inválido. Por favor sube PNG, JPG o SVG"
+    }
+  }
+}

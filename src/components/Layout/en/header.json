@@ -1,0 +1,18 @@
+{
+  "slogan": "Companies: Your opportunity to shape the future of Web3 Careers",
+  "nav": {
+    "web3Jobs": "Web3 Jobs",
+    "salaries": "Salaries",
+    "internships": "Internships",
+    "learnWeb3": "Learn Web3",
+    "topWeb3Jobs": "TOP Web3 Jobs",
+    "login": "Login",
+    "postJob": "Post a Job",
+    "myAccount": "My Account",
+    "logout": "Logout"
+  },
+  "languageSelector": {
+    "heading": "Select Language",
+    "changeLanguageLabel": "Change Language"
+  }
+}

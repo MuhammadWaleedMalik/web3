@@ -1,0 +1,236 @@
+{
+  "pageTitle": "发布职位",
+  "pageSubtitle": "为您的Web3职位寻找完美候选人",
+  "steps": {
+    "step1": "职位详情",
+    "step2": "公司信息",
+    "step3": "职位要求",
+    "step4": "审核发布"
+  },
+  "form": {
+    "jobDetails": {
+      "title": "职位详情",
+      "jobTitle": {
+        "label": "职位名称",
+        "placeholder": "例如：高级区块链开发工程师",
+        "help": "请具体说明并包含职级"
+      },
+      "jobCategory": {
+        "label": "职位类别",
+        "placeholder": "选择类别",
+        "options": {
+          "development": "开发",
+          "design": "设计",
+          "marketing": "市场营销",
+          "community": "社区运营",
+          "business": "商务拓展",
+          "operations": "运营",
+          "legal": "法律与合规",
+          "finance": "金融",
+          "product": "产品管理",
+          "other": "其他"
+        }
+      },
+      "jobType": {
+        "label": "雇佣类型",
+        "options": {
+          "fullTime": "全职",
+          "partTime": "兼职",
+          "contract": "合同工",
+          "freelance": "自由职业",
+          "internship": "实习"
+        }
+      },
+      "workLocation": {
+        "label": "工作地点类型",
+        "options": {
+          "remote": "远程",
+          "hybrid": "混合办公",
+          "onsite": "现场办公"
+        }
+      },
+      "location": {
+        "label": "地点",
+        "placeholder": "例如：上海或全球",
+        "help": "对于远程职位，可以指定时区偏好"
+      },
+      "salary": {
+        "label": "薪资范围",
+        "minPlaceholder": "最低",
+        "maxPlaceholder": "最高",
+        "currency": "货币",
+        "period": {
+          "label": "周期",
+          "hourly": "每小时",
+          "monthly": "每月",
+          "yearly": "每年"
+        },
+        "help": "选填 - 如未指定可留空"
+      },
+      "experienceLevel": {
+        "label": "经验要求",
+        "options": {
+          "entry": "入门级",
+          "junior": "初级",
+          "mid": "中级",
+          "senior": "高级",
+          "lead": "主管级",
+          "executive": "高管级"
+        }
+      },
+      "description": {
+        "label": "职位描述",
+        "placeholder": "描述职位、职责以及这个职位的独特之处...",
+        "help": "包含角色、团队和项目的详细信息"
+      },
+      "tags": {
+        "label": "所需技能/标签",
+        "placeholder": "输入技能后按回车",
+        "help": "添加相关技能（例如：Solidity, React, 社区管理）"
+      }
+    },
+    "companyInfo": {
+      "title": "公司信息",
+      "companyName": {
+        "label": "公司名称",
+        "placeholder": "例如：Web3创新有限公司"
+      },
+      "companyLogo": {
+        "label": "公司标志",
+        "uploadText": "上传标志",
+        "dragDrop": "或拖放文件",
+        "fileTypes": "PNG、JPG、SVG格式，最大2MB",
+        "help": "推荐尺寸：200x200像素"
+      },
+      "companyWebsite": {
+        "label": "公司网站",
+        "placeholder": "https://your-company.com"
+      },
+      "companySize": {
+        "label": "公司规模",
+        "options": {
+          "1-10": "1-10人",
+          "11-50": "11-50人",
+          "51-200": "51-200人",
+          "201-500": "201-500人",
+          "501+": "500人以上"
+        }
+      },
+      "foundedYear": {
+        "label": "成立年份",
+        "placeholder": "例如：2021"
+      },
+      "industry": {
+        "label": "行业",
+        "options": {
+          "defi": "DeFi",
+          "nft": "NFT/游戏",
+          "layer1": "Layer 1/基础设施",
+          "layer2": "Layer 2/扩容",
+          "dao": "DAO/治理",
+          "cefi": "CeFi/交易所",
+          "wallet": "钱包/接口",
+          "tooling": "开发者工具",
+          "security": "安全/审计",
+          "media": "媒体/教育",
+          "other": "其他"
+        }
+      },
+      "companyDescription": {
+        "label": "公司描述",
+        "placeholder": "向候选人介绍您的公司、使命和文化...",
+        "help": "突出您公司在Web3领域的独特之处"
+      },
+      "benefits": {
+        "label": "福利待遇",
+        "placeholder": "输入福利后按回车",
+        "help": "例如：远程工作、代币分配、医疗保险"
+      }
+    },
+    "requirements": {
+      "title": "职位要求与申请",
+      "requiredSkills": {
+        "label": "必备技能",
+        "placeholder": "必须掌握的技能（输入后按回车）",
+        "help": "候选人必须掌握的必备技能"
+      },
+      "niceToHave": {
+        "label": "加分技能",
+        "placeholder": "优先技能（输入后按回车）",
+        "help": "会更有优势的额外技能"
+      },
+      "responsibilities": {
+        "label": "主要职责",
+        "placeholder": "列出该职位的主要职责...",
+        "help": "详细说明日常工作职责"
+      },
+      "qualifications": {
+        "label": "任职资格",
+        "placeholder": "列出所需的资格和经验...",
+        "help": "教育背景、工作年限、证书要求"
+      },
+      "languages": {
+        "label": "语言要求",
+        "placeholder": "例如：英语（流利）、普通话"
+      },
+      "applicationMethod": {
+        "label": "申请方式",
+        "options": {
+          "email": "邮箱申请",
+          "external": "外部链接",
+          "internal": "平台内申请"
+        }
+      },
+      "applicationEmail": {
+        "label": "申请邮箱",
+        "placeholder": "hr@company.com"
+      },
+      "applicationUrl": {
+        "label": "申请链接",
+        "placeholder": "https://company.com/careers/apply"
+      },
+      "applicationDeadline": {
+        "label": "申请截止日期",
+        "placeholder": "选择日期"
+      }
+    },
+    "review": {
+      "title": "审核发布",
+      "preview": "职位预览",
+      "edit": "编辑",
+      "confirmDetails": "请仔细审核所有信息",
+      "payment": {
+        "title": "支付信息",
+        "free": "免费发布",
+        "price": "发布价格",
+        "total": "总计"
+      },
+      "terms": {
+        "agree": "我同意",
+        "termsLink": "服务条款",
+        "and": "和",
+        "privacyLink": "隐私政策"
+      }
+    },
+    "buttons": {
+      "back": "返回",
+      "next": "下一步",
+      "review": "审核",
+      "post": "发布职位",
+      "posting": "发布中...",
+      "saveDraft": "保存草稿",
+      "preview": "预览"
+    },
+    "messages": {
+      "success": "职位发布成功！",
+      "error": "发布失败，请重试",
+      "required": "此字段为必填项",
+      "invalidEmail": "邮箱格式无效",
+      "invalidUrl": "链接格式无效",
+      "minSalary": "最低薪资必须小于最高薪资",
+      "maxSalary": "最高薪资必须大于最低薪资",
+      "fileTooLarge": "文件大小不能超过2MB",
+      "invalidFileType": "文件格式无效，请上传PNG、JPG或SVG格式"
+    }
+  }
+}

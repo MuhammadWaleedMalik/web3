@@ -1,0 +1,338 @@
+{
+  "page1": {
+    "heading": "WEB3 是新的范式",
+    "heading2": "正在崛起",
+    "description": "在 7,116 个项目中浏览 71,822 个 Web3 区块链职位。根据薪资、地点和技能筛选最佳远程加密职位。",
+    "subText": "web3.career 现已成为",
+    "partnerText": "接收新 Web3 职位的电子邮件",
+    "mainImage": "/images/assests/6.PNG"
+  },
+  "page2": {
+    "tags": [
+      "AI分析师", "后端", "比特币", "区块链", "社区经理", "加密", "密码学", "CTO",
+      "客户支持", "DAO", "数据科学", "DeFi", "设计", "开发者关系", "DevOps", "Discord",
+      "经济设计师", "入门级", "ERC", "ERC 20", "EVM", "前端", "全栈", "游戏",
+      "Ganache", "Golang", "Hardhat", "实习生", "Java", "JavaScript", "Layer 2", "营销", "移动",
+      "版主", "NFT", "Node", "非技术", "开源", "OpenZeppelin", "加密支付", "产品经理",
+      "项目经理", "React", "ReFi", "研究", "Ruby", "Rust", "销售", "智能合约", "Solana",
+      "Solidity", "Truffle", "Web3.py", "Web3.js", "零知识"
+    ]
+  },
+  "page3": {
+    "leftColumn": [
+      {
+        "time": "10h",
+        "location": "欧洲（远程优先，需频繁区域旅行）",
+        "tags": ["remote", "bitcoin"],
+        "company": "Fedi, Inc.",
+        "role": "欧洲大师",
+        "salary": ""
+      },
+      {
+        "time": "4d",
+        "location": "加拿大、美国、拉美、欧洲、亚洲、大洋洲",
+        "tags": ["dev", "senior", "blockchain", "angular", "golang"],
+        "company": "Lemon.io",
+        "role": "高级区块链开发者",
+        "salary": "$70k - $172k"
+      },
+      {
+        "time": "5d",
+        "location": "欧洲境内远程",
+        "tags": ["engineer", "security", "remote", "aws", "blockchain"],
+        "company": "Hashgraph",
+        "role": "产品安全工程师",
+        "salary": ""
+      },
+      {
+        "time": "5d",
+        "location": "远程",
+        "tags": ["executive", "remote", "rust", "solana", "typescript"],
+        "company": "Genius",
+        "role": "工程副总裁",
+        "salary": "$200k - $300k"
+      },
+      {
+        "time": "9d",
+        "location": "远程",
+        "tags": ["remote", "lead", "tech lead", "backend", "defi"],
+        "company": "Tether",
+        "role": "技术主管 - 钱包",
+        "salary": ""
+      },
+      {
+        "time": "17d",
+        "location": "远程",
+        "tags": ["community manager", "non tech", "lead", "bitcoin"],
+        "company": "Fedi, Inc.",
+        "role": "社区空间负责人",
+        "salary": ""
+      },
+      {
+        "time": "19d",
+        "location": "远程",
+        "tags": ["engineer", "blockchain", "cosmos", "python"],
+        "company": "ZIGChain",
+        "role": "区块链工程师",
+        "salary": "$120k - $150k"
+      },
+      {
+        "time": "20d",
+        "location": "布鲁克林威廉斯堡",
+        "tags": ["backend", "engineer", "crypto", "golang"],
+        "company": "Blackwing",
+        "role": "后端工程师",
+        "salary": "$150k - $250k"
+      },
+      {
+        "time": "3h",
+        "location": "纽约，NY",
+        "tags": ["finance", "executive", "crypto"],
+        "company": "Kast",
+        "role": "产品总监",
+        "salary": "$126k - $180k"
+      },
+      {
+        "time": "3h",
+        "location": "新加坡",
+        "tags": ["product manager", "growth", "crypto"],
+        "company": "Kast",
+        "role": "增长产品经理",
+        "salary": "$87k - $150k"
+      },
+      {
+        "time": "6h",
+        "location": "旧金山",
+        "tags": ["blockchain", "crypto", "nft"],
+        "company": "Whistler Partners",
+        "role": "企业加密助理",
+        "salary": "$260k - $390k"
+      },
+      {
+        "time": "11h",
+        "location": "旧金山",
+        "tags": ["strategy", "crypto", "gaming"],
+        "company": "a16z",
+        "role": "合伙人",
+        "salary": "$275k - $320k"
+      },
+      {
+        "time": "12h",
+        "location": "弗吉尼亚州泰森斯角",
+        "tags": ["finance", "bitcoin", "crypto"],
+        "company": "microstrategy1",
+        "role": "财务报告经理",
+        "salary": "$90k - $112k"
+      },
+      {
+        "time": "1d",
+        "location": "阿布扎比",
+        "tags": ["blockchain", "crypto", "exchange"],
+        "company": "Binance",
+        "role": "区块链开发者",
+        "salary": ""
+      }
+    ],
+    "rightColumn": {
+      "jobDescription": "职位描述\n\n我们正在寻找一位欧洲大师加入 Fedi Order，帮助扩展我们通过自由技术赋能全球社区的使命。\n\n这是一个高级区域领导角色，负责构建和运营 Fedi 的欧洲生态系统。您将拥有社区增长、合作伙伴关系和团队发展的执行权——与全球领导层密切合作，推动采用并培养高绩效的骑士、大使和合作伙伴网络。\n\n您对成果负责。您将制定战略、协调团队、跟踪绩效，并确保区域活动转化为可衡量的增长。此角色结合了战略领导与运营所有权。\n\n关于 Fedi Order\n\nFedi Order 是一群高度积极、充满激情的个人，致力于支持 Fedi 将超比特币化带到他们的地区。我们相信货币和通信的自由，通过动手支持、现实世界教育以及自由技术的日常使用专业知识来赋能社区，帮助构建有韧性的本地经济和更好地扩展自由的工具。\n\nAI 赋能领导力\n\nFedi 正在向更多 AI 增强的运营方式演进。我们重视系统思考并通过技术主动提升杠杆的领导者。我们期望您熟悉使用 AI 工具来改进研究、报告、规划和协调。\n\n主要职责\n\n区域战略与增长\n• 定义并执行 Fedi 的欧洲增长战略\n• 识别优先市场并领导区域扩展工作\n• 通过骑士和大使的领导推动成果\n• 招聘、入职和管理骑士\n\n社区与生态系统发展\n• 与比特币社区建立战略合作伙伴关系\n• 支持社区和组织者的入职\n• 领导区域合作和特别倡议\n• 在会议和生态系统活动中代表 Fedi\n\n跨职能执行\n• 与业务开发合作制定 GTM 策略\n• 为营销提供区域内容和洞察\n• 向产品与工程提供反馈\n• 支持运营在本地人才 sourcing\n\n要求\n\n• 7年以上高级社区或区域领导角色经验\n• 2-3年以上比特币或去中心化生态系统经验\n• 领导多国团队经验\n• 强大的欧洲比特币/科技网络\n• 通过他人驱动成果的证明能力\n• 合作伙伴关系管理经验\n• 流利英语；额外欧洲语言优先\n• 愿意在欧洲旅行\n\n福利\n\n• 具有竞争力的薪资包和股票期权\n• 灵活带薪假期\n• 全球旅行机会\n• 培训和导师计划\n• 设备和工作费用覆盖\n\n加入我们\n\n如果您对构建社区驱动的金融基础设施感到兴奋，我们很想听到您的声音。\n\n请将您的简历发送至 job@fedi.xyz",
+      "applyButton": "立即申请"
+    }
+  },
+  "page4": {
+    "sections": [
+      {
+        "title": "远程 Web3 职位",
+        "description": "寻找远程加密职位。我们提供各种远程加密职位，包括 Web3 开发者、前端和后端开发者以及客户支持。从世界任何地方申请，加入这个激动人心的行业。",
+        "items": [
+          "后端远程职位", "客户支持", "DeFi 职位", "设计职位",
+          "开发入门级", "开发远程", "前端", "全栈",
+          "Golang", "Javascript", "初级开发", "移动",
+          "NFT 职位", "React", "智能合约", "Solidity",
+          "技术主管", "Rust", "Solana"
+        ]
+      },
+      {
+        "title": "远程非技术 Web3 职位",
+        "description": "在 Web3 项目中开启您的远程非技术加密职业。我们为对加密充满热情的专业人士提供一系列激动人心的机会。营销、销售、设计以及其他远程非技术 Web3 职位。",
+        "items": [
+          "社区经理", "文案写作", "非技术入门级",
+          "HR 职位", "非技术初级", "营销", "产品经理",
+          "项目经理", "招聘专员", "销售", "社交媒体"
+        ]
+      },
+      {
+        "title": "Web3 开发者薪资",
+        "description": "按地点、职位、资历和公司检查加密货币职位薪资基准。我们的数据每小时更新，确保您获得最准确和最新的信息。",
+        "items": [
+          "加密薪资", "以太坊开发者", "NFT 薪资", "密码学",
+          "Python 开发者", "Unity 开发者", "Solana 开发者", "iOS 开发者",
+          "C++ 开发者", "Android 开发者", "Solidity 开发者", "Flutter 开发者",
+          "区块链开发者", "JavaScript 开发者", "智能合约",
+          "后端开发者", "CTO 薪资", "前端开发者", "全栈",
+          "领导开发者", "高级开发者", "初级开发者", "Rust 开发者",
+          "Golang 开发者", "React 开发者", "Node.js", "Java 开发者",
+          "DevOps", "机器学习工程师", "QA 工程师", "AI 工程师"
+        ]
+      },
+      {
+        "title": "Web3 非技术薪资",
+        "description": "了解您在 Web3 非技术角色中的潜在收入。我们提供 Web3 非技术薪资的全面数据库。",
+        "items": [
+          "法律薪资", "HR 薪资", "社区经理", "营销",
+          "销售薪资", "产品经理", "项目经理",
+          "社交媒体", "设计薪资", "金融", "领导",
+          "高级", "初级", "招聘专员"
+        ]
+      },
+      {
+        "title": "顶级 Web3 城市",
+        "description": "查找您附近的加密货币职位。浏览您所在区域的各种加密货币职位。",
+        "items": [
+          "阿姆斯特丹", "亚特兰大", "奥斯汀", "曼谷", "柏林",
+          "波士顿", "芝加哥", "迪拜", "都柏林", "香港",
+          "里斯本", "伦敦", "洛杉矶", "纽约",
+          "旧金山", "新加坡", "悉尼", "特拉维夫",
+          "多伦多", "温哥华"
+        ]
+      },
+      {
+        "title": "顶级地区",
+        "description": "加密货币职位的顶级地区的全面数据库。",
+        "items": ["亚洲", "欧洲", "非洲", "大洋洲", "北美", "南美"]
+      },
+      {
+        "title": "学习 Web3",
+        "description": "帮助您快速上手 Web3 的资源和学习材料。",
+        "items": [
+          "文章", "书籍", "训练营", "挑战", "课程",
+          "面试", "新闻", "开源", "教程", "视频",
+          "白皮书", "高级", "初学者", "中级",
+          "A16z", "AI", "比特币", "区块链", "职业建议",
+          "社区经理", "计算机科学", "加密",
+          "DAO", "DApp", "DeFi", "Discord", "以太坊",
+          "Hardhat", "JavaScript", "机器学习", "NFT",
+          "Python", "React", "Rust", "智能合约", "Solana",
+          "Solidity", "Web3", "零知识"
+        ]
+      },
+      {
+        "title": "雇佣 Web3 开发者",
+        "description": "寻找经验丰富的 Web3 开发者，准备将他们的专业知识带给您的团队。",
+        "items": [
+          "AI 开发者", "分析师", "Android 开发者", "区块链开发者",
+          "C++ 开发者", "社区经理", "文案写作", "CTO",
+          "客户支持", "数据科学家", "设计师",
+          "DevOps", ".Net 开发者", "活动经理", "Flutter 开发者",
+          "前端", "全栈", "游戏开发者", "Golang 开发者",
+          "HR", "iOS 开发者", "Java 开发者", "法律专家",
+          "营销人员", "Node.js 开发者", "PHP 开发者", "产品经理",
+          "项目经理", "提示工程师", "Python 开发者",
+          "QA 工程师", "React Native", "招聘专员", "Ruby 开发者",
+          "Rust 开发者", "销售", "安全专家", "SEO 专家",
+          "社交媒体", "Solana 开发者", "Solidity 开发者", "UX 研究员"
+        ]
+      },
+      {
+        "title": "福利",
+        "description": "按与您的优先事项一致的福利过滤职位。",
+        "items": [
+          "4天工作周", "401(k)", "异步", "公司度假",
+          "联合办公预算", "牙科", "分布式团队",
+          "股权", "健身房会员", "FSA", "家庭办公室",
+          "HSA", "学习预算", "医疗", "心理健康",
+          "加密支付", "利润分享", "化名",
+          "带薪休假", "无限假期", "视力"
+        ]
+      },
+      {
+        "title": "更多",
+        "description": "探索区块链技术的更多机会。",
+        "items": [
+          "Laser Eyes Generator", "What is Web3?", "FAQ",
+          "Web3 公司", "增长最快公司", "Twitter",
+          "Discord", "雇佣开发者", "广告", "播客",
+          "API", "帖子"
+        ]
+      }
+    ]
+  },
+  "page5": {
+    "title": "最新产品",
+    "products": [
+      {
+        "name": "加密硬件钱包",
+        "price": "$89.99",
+        "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?q=80&w=1000"
+      },
+      {
+        "name": "NFT 艺术收藏",
+        "price": "$149.99",
+        "image": "https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?q=80&w=1000"
+      },
+      {
+        "name": "区块链课程",
+        "price": "$129.99",
+        "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55?q=80&w=1000"
+      },
+      {
+        "name": "DeFi 指南书籍",
+        "price": "$49.99",
+        "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1000"
+      }
+    ]
+  },
+  "page6": {
+    "title": "关于 Web3 Career",
+    "description": "我们正在构建 Web3 的工作未来。我们的平台将有才华的专业人士与全球创新区块链项目连接起来。加入我们，共同塑造去中心化经济。",
+    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070"
+  },
+  "page7": {
+    "title": "职业路径",
+    "items": [
+      {
+        "title": "开发者",
+        "subtitle": "构建下一代 dApp 和协议",
+        "buttonText": "查看职位"
+      },
+      {
+        "title": "设计师",
+        "subtitle": "为 Web3 应用创建美丽界面",
+        "buttonText": "查看职位"
+      },
+      {
+        "title": "社区经理",
+        "subtitle": "成长并互动繁荣的加密社区",
+        "buttonText": "查看职位"
+      },
+      {
+        "title": "营销",
+        "subtitle": "讲述区块链创新的引人入胜故事",
+        "buttonText": "查看职位"
+      },
+      {
+        "title": "法律与合规",
+        "subtitle": "导航 Web3 的监管格局",
+        "buttonText": "查看职位"
+      },
+      {
+        "title": "高管",
+        "subtitle": "在去中心化未来领导团队",
+        "buttonText": "查看职位"
+      }
+    ]
+  },
+  "page8": {
+    "title": "全球机会",
+    "description": "在世界任何地方工作。我们的平台将您与全球领先区块链公司的远程 Web3 职位连接起来。",
+    "backgroundImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070"
+  },
+  "page9": {
+    "title": "访问我们的平台",
+    "description": "今天开始您的 Web3 之旅",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070"
+  },
+  "page10": {
+    "title": "全球总部",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a316bc5c6e5%3A0xbcdd1a4c2c7c8d8c!2sWall%20Street!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+  }
+}
