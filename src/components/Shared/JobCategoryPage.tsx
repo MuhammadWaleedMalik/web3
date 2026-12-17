@@ -3,7 +3,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, ChevronLeft, ChevronRight, Filter, X, Briefcase, MapPin, Clock, DollarSign } from 'lucide-react';
 import { Job, JobCategoryPageProps, PaginationProps } from '../../types/jobs';
-import { getJobsByCategory } from '../../pages/data/jobs';
+import { getJobsByCategory } from '../../views/data/jobs';
 import ApplicationModal from './ApplicationModal';
 
 // Matrix Rain effect component

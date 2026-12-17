@@ -38,7 +38,7 @@ interface PricingContent {
       title: string;
       subtitle: string;
       fields: {
-        churchName: string;
+        companyName: string;
         plan: string;
         submit: string;
       };
@@ -68,7 +68,7 @@ const defaultContent: PricingContent = {
       title: "Subscribe to a Plan",
       subtitle: "Complete the form to subscribe to a plan.",
       fields: {
-        churchName: "Church Name",
+        companyName: "Company Name",
         plan: "Pricing Plan",
         submit: "Subscribe Now",
       },

@@ -19,7 +19,7 @@ export const mockJobs: Job[] = [
       "Strong background in cryptography"
     ],
     benefits: ["Remote Work", "Token Allocation", "Health Insurance", "Conference Budget", "Unlimited PTO"],
-    applicationEmail: "careers@ethereum.org",
+    applicationEmail: "farmchaintrace@info.com",
     postedDate: "2025-02-15",
     category: "all",
     type: "fullTime",
@@ -158,7 +158,7 @@ export const mockJobs: Job[] = [
       "Published security research"
     ],
     benefits: ["Remote Work", "Research Budget", "Conference Speaking", "Flexible Hours"],
-    applicationEmail: "careers@trailofbits.com",
+    applicationEmail: "farmchaintrace@info.com",
     postedDate: "2025-02-13",
     category: "all",
     type: "fullTime",
@@ -436,7 +436,7 @@ export const mockJobs: Job[] = [
       "Good communication skills"
     ],
     benefits: ["Remote Work", "Mentorship", "Learning Budget", "Flexible Hours"],
-    applicationEmail: "careers@openzeppelin.com",
+    applicationEmail: "farmchaintrace@info.com",
     postedDate: "2025-02-07",
     category: "all",
     type: "fullTime",
@@ -714,7 +714,7 @@ export const mockJobs: Job[] = [
       "Risk management expertise"
     ],
     benefits: ["Performance Bonus", "Remote Work", "Top-tier Compensation", "Trading Capital"],
-    applicationEmail: "careers@jumpcrypto.com",
+    applicationEmail: "farmchaintrace@info.com",
     postedDate: "2025-02-11",
     category: "top",
     type: "fullTime",
@@ -936,7 +936,7 @@ export const mockJobs: Job[] = [
     description: "Lead crypto investments at Paradigm.",
     requirements: ["10+ years investing", "Deep Web3 network", "Technical background"],
     benefits: ["Carry", "Remote Work", "Global Impact"],
-    applicationEmail: "careers@paradigm.xyz",
+    applicationEmail: "farmchaintrace@info.com",
     postedDate: "2025-02-04",
     category: "top",
     type: "fullTime",

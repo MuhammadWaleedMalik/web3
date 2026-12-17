@@ -79,7 +79,7 @@ const Terms: React.FC = () => {
           <p className="text-gray-600">
             If you have any questions about these terms, please contact us at{' '}
             <a 
-              href="mailto:opendata@stib.brussels" 
+              href="mailto:farmchaintrace@info.com" 
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >

@@ -212,11 +212,11 @@ const Privacy: React.FC = () => {
           <p className="text-gray-400">
             {pageContent.footer?.question || "If you have any questions about these terms, please contact us at"}{' '}
             <a 
-              href={`mailto:${pageContent.footer?.email || 'privacy@stib-mivb.brussels'}`} 
+              href={`mailto:${pageContent.footer?.email || 'farmchaintrace@info.com'}`} 
               className="font-medium hover:underline transition-colors duration-300"
               style={{ color: primaryColor }}
             >
-              {pageContent.footer?.email || 'privacy@stib-mivb.brussels'}
+              {pageContent.footer?.email || 'farmchaintrace@info.com'}
             </a>
           </p>
         </motion.div>

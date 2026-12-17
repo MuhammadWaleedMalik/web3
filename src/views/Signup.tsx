@@ -149,7 +149,6 @@ const Signup: React.FC = () => {
                   required
                   className="appearance-none relative block w-full px-10 py-3 border border-gray-300 placeholder-gray-500 rounded-lg focus:outline-none focus:ring-2 focus:z-10 sm:text-sm"
                   style={{
-                    focusRingColor: colors.primaryColor1,
                     borderColor: colors.primaryColor1 + '40'
                   }}
                   placeholder="Full name"
@@ -175,7 +174,6 @@ const Signup: React.FC = () => {
                   required
                   className="appearance-none relative block w-full px-10 py-3 border border-gray-300 placeholder-gray-500 rounded-lg focus:outline-none focus:ring-2 focus:z-10 sm:text-sm"
                   style={{
-                    focusRingColor: colors.primaryColor1,
                     borderColor: colors.primaryColor1 + '40'
                   }}
                   placeholder="Email address"
@@ -201,7 +199,6 @@ const Signup: React.FC = () => {
                   required
                   className="appearance-none relative block w-full px-10 py-3 pr-10 border border-gray-300 placeholder-gray-500 rounded-lg focus:outline-none focus:ring-2 focus:z-10 sm:text-sm"
                   style={{
-                    focusRingColor: colors.primaryColor1,
                     borderColor: colors.primaryColor1 + '40'
                   }}
                   placeholder="Password"
@@ -238,7 +235,6 @@ const Signup: React.FC = () => {
                   required
                   className="appearance-none relative block w-full px-10 py-3 border border-gray-300 placeholder-gray-500 rounded-lg focus:outline-none focus:ring-2 focus:z-10 sm:text-sm"
                   style={{
-                    focusRingColor: colors.primaryColor1,
                     borderColor: colors.primaryColor1 + '40'
                   }}
                   placeholder="Confirm password"
@@ -266,7 +262,6 @@ const Signup: React.FC = () => {
               className="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50"
               style={{
                 backgroundColor: colors.primaryColor1,
-                focusRingColor: colors.primaryColor1
               }}
             >
               {isLoading ? 'Creating account...' : 'Create account'}

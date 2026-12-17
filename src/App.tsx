@@ -6,30 +6,30 @@ import { NotificationProvider } from './context/NotificationContext';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
-import Home from './pages/Home';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Blog from './pages/Blog';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import Home from './views/Home';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Blog from './views/Blog';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
-
-
-import Join from './pages/Services/JoinChurches';
-import Donate from './pages/Services/Donate';
-import Pledges from './pages/Services/Pledges';
-import ManageEvents from './pages/Services/ManageEvents';
-import Pricing from './pages/Pricing';
+import FAQs from './views/Faqs';
 
 
-import Jobs from './pages/Jobs';
-import TopJobs from './pages/TopJobs.tsx';
-import Internships from './pages/Internships.tsx';
-import LearnWeb3 from './pages/LearnWeb3.tsx';
-import Salaries from './pages/Salaries.tsx';
+import Join from './views/Services/JoinChurches';
+import Donate from './views/Services/Donate';
+import Pledges from './views/Services/Pledges';
+import ManageEvents from './views/Services/ManageEvents';
+import Pricing from './views/Pricing';
+
+
+import Jobs from './views/Jobs';
+import TopJobs from './views/TopJobs.tsx';
+import Internships from './views/Internships.tsx';
+import LearnWeb3 from './views/LearnWeb3.tsx';
+import Salaries from './views/Salaries.tsx';
 
 import Dashboard from './admin/components/Dashboard';
 
